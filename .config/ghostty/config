@@ -1,0 +1,17 @@
+font-size = 16
+background-opacity = 0.85
+background-blur-radius = 70
+theme = Catpuccin Mocha
+clipboard-read = allow
+clipboard-write = allow
+window-height = 38
+window-width = 140
+copy-on-select = clipboard
+
+shell-integration-features = no-cursor,sudo
+cursor-style = block
+
+keybind = global:ctrl+s=toggle_quick_terminal
+keybind = option+backspace=text:\x17
+
+keybind = shift+enter=text:\x1b\r
